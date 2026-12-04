@@ -42,7 +42,7 @@ export default class PanelGridMenu extends PopupMenu {
 		// Code from PopupMenu's constructor
 		this._boxPointer = new_boxpointer;
 		// the old actor must be replaced before being destroyed, since its `destroy` signal
-		// destroys the menu
+		// destroys the menu (from the actor setter in PopupMenuBase)
 		this.actor = this._boxPointer;
 		old_boxpointer.destroy();
 		this.actor._delegate = this;
